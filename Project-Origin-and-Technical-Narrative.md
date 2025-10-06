@@ -7,6 +7,7 @@ The early versions of AimForTheCamera relied on an incorrect method that checked
 (don’t be alarmed by the low-level code — I no longer have the original source code of the first version, so I had to decompile the script with Sanny Builder)
 
 When the condition was true, the script simply used an existing command from the game’s scripting system to change the player’s Z angle.
+
 <img width="518" height="63" alt="image" src="https://github.com/user-attachments/assets/4240e18a-30db-4bbb-96d9-4afa50e9b213" />
 
 However, this was a poor approach — both visually and functionally. If what we really wanted was related to the state of the camera, what sense did it make to check the player’s animation?
