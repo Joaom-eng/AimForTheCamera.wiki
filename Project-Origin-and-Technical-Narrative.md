@@ -27,3 +27,5 @@ The mod works by identifying the current camera mode and temporarily storing bot
 It is important to note that the mod does not completely remove all camera reorientation. Movements such as walking or running still trigger natural reorientation, as in the base game. The fix is focused specifically on the undesired reorientation that occurs when aiming, un-aiming, or shooting.
 
 This approach solved the original problem while preserving the intended camera behavior in other situations.
+
+This project uses [AML (AndroidModloader)](https://github.com/AndroidModLoader).
